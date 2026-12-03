@@ -76,7 +76,7 @@ Share your creations! I love to feature them in the "Wall of Fame" 😊
 
 ## Contributing
 
-Contributions are welcome! Please read the [contributing guidelines](CONTRIBUTING.md) for more details on how to get involved.
+Contributions are welcome! Open an issue or a pull request to get involved.
 
 ## License
 
